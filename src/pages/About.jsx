@@ -23,7 +23,7 @@ function Star() {
 const REASONS = [
   {
     n: '01',
-    text: 'To exist as one more example that this work has room for women, especially women of colour.',
+    text: 'As one more example that this work has room for women, especially women of colour.',
   },
   {
     n: '02',
